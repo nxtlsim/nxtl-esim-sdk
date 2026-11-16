@@ -94,6 +94,8 @@ These are separate NXTL repositories. They are not published packages.
 - [nxtl-balance-alerts](https://github.com/nxtlsim/nxtl-balance-alerts) — poll `GET /balance` and alert when the pool is low.
 - [awesome-esim](https://github.com/nxtlsim/awesome-esim) — list of eSIM tools. The NXTL entry is under Provider APIs and SDKs.
 
+- Read more: [Pricing a multi-country trip from a public per-GB rate feed](https://dev.to/nxtlsim/pricing-a-multi-country-trip-from-a-public-per-gb-rate-feed-and-why-the-cheapest-rate-isnt-your-4m2m) (Dev.to) — worked example using NXTL's public pricing endpoint.
+
 Samples in this repo are under [Examples](#examples).
 
 ## License
