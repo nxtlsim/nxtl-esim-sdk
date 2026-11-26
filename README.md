@@ -93,6 +93,7 @@ These are separate NXTL repositories. They are not published packages.
 - [nxtl-webhook-starter](https://github.com/nxtlsim/nxtl-webhook-starter) — verify `X-NXTL-Signature-V1` and forward webhook events.
 - [nxtl-balance-alerts](https://github.com/nxtlsim/nxtl-balance-alerts) — poll `GET /balance` and alert when the pool is low.
 - [awesome-esim](https://github.com/nxtlsim/awesome-esim) — list of eSIM tools. The NXTL entry is under Provider APIs and SDKs.
+- AI assistants: Business accounts can also connect Claude, ChatGPT or another MCP app through the NXTL Business MCP server (dashboard: Assistants), with preview-then-confirm for changes. See the [API reference](https://nxtlsim.com/nxtl-api-reference/). Consumer accounts use [NXTL MCP](https://nxtlsim.com/mcp/) ([registry metadata](https://github.com/nxtlsim/nxtl-mcp)).
 
 - Read more: [Pricing a multi-country trip from a public per-GB rate feed](https://dev.to/nxtlsim/pricing-a-multi-country-trip-from-a-public-per-gb-rate-feed-and-why-the-cheapest-rate-isnt-your-4m2m) (Dev.to) — worked example using NXTL's public pricing endpoint.
 
